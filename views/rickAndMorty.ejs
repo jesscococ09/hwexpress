@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include("partials/head.ejs") %>
+    <title>Rick and Morty</title>
+</head>
+
+<body>
+
+    <%- include("partials/nav.ejs") %>
+
+    <h1>Characters</h1>
+
+    <h2>Main Cast</h2>
+
+    <!-- displays name and image of characters 1-5 from the rick and morty api -->
+    <div class="rickAndMorty-characters">
+
+        <% characters.forEach(character => { %>
+            <div class="character-card">
+
+                <a href="/rickAndMortyCharacterInfo?characterName=<%= encodeURIComponent(character.name.toLowerCase()) %>">
+                    <img src="<%= character.image %>" alt="<%= character.name %>">
+                    <h2><%= character.name %></h2>
+                </a>
+
+            </div>
+        <% }) %>
+
+    </div>
+
+    <br>
+
+    <h3>Search for a character</h3>
+
+    <form action="/rickAndMortyCharacterInfo" method="GET">
+        <input type="text" name="characterName" placeholder="Search for a character">
+        <button type="submit">Search</button>
+    </form>
+
+    <%- include("partials/footer.ejs") %>
+
+</body>
+
+</html>

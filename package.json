@@ -1,0 +1,22 @@
+{
+  "name": "earthquake",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0",
+    "node-fetch": "^3.3.2",
+    "random-rick-and-morty-character-v2": "^1.0.1",
+    "rick-and-morty": "^1.0.1",
+    "rick-and-morty-forever": "^0.0.15"
+  }
+}

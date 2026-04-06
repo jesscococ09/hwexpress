@@ -1,0 +1,237 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  background: url("https://external-preview.redd.it/rick-morty-and-no-mans-sky-mashup-wallpaper-taken-from-r-v0-KC6_WNamrTLcZHHUnxqdLR42N1tS6dCo4WlxEigZYp0.jpg?auto=webp&s=2b9859243e09d35e1ec71566f54703edd9eb3954")
+              no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Inter", sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  text-align: center;
+  width: 100%;
+  margin: 40px 0 20px;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+  text-decoration: underline;
+}
+h2,h3 {
+  text-align: center;
+  width: 100%;
+  margin: 30px 0 15px;
+  font-weight: 600;
+}
+h3 {
+  color: black;
+  background-color: #fff;
+}
+
+
+h2, p, a {
+  text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+}
+
+main, body > div, body > form {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.navbar {
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-link {
+  font-size: 1.1rem;
+  padding: 10px 15px;
+}
+
+.nav-link:hover {
+  opacity: 0.8;
+}
+.navbar .form-control {
+  padding-top: 2px;
+  padding-bottom: 2px;
+  font-size: 0.9rem;
+}
+
+.navbar .btn {
+  padding-top: 2px;
+  padding-bottom: 2px;
+  font-size: 0.9rem;
+}
+.home-images {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 30px auto 50px;
+}
+
+.home-images a {
+  width: 200px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.home-images img {
+  width: 200px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid black;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-images img:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.rickAndMorty-characters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.character-card {
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(4px);
+  padding: 15px;
+  border-radius: 12px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.25s ease;
+}
+.character-card a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.character-card a:hover {
+  text-decoration: underline; /* optional */
+}
+
+.character-card:hover {
+  transform: translateY(-5px);
+}
+
+.character-card img {
+  width: 100%;
+  border-radius: 10px;
+  border: 3px solid black;
+}
+
+.character-info {
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(4px);
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.character-info img {
+  border-radius: 10px;
+  border: 3px solid black;
+  margin-bottom: 15px;
+}
+
+.random-character {
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(4px);
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.random-character img {
+  width: 250px;
+  border-radius: 10px;
+  border: 3px solid black;
+  margin-bottom: 15px;
+}
+
+.episode-info {
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(4px);
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.episode-info img {
+  border-radius: 10px;
+  border: 3px solid black;
+  margin-bottom: 15px;
+}
+
+img[alt="Random Rick and Morty GIF"] {
+  display: block;
+  margin: 20px auto 40px;
+  border-radius: 12px;
+  max-width: 90%;
+  border: 3px solid black;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0 40px;
+}
+
+form input[type="text"] {
+  padding: 10px;
+  width: 260px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #00b5cc;
+  color: white;
+  cursor: pointer;
+}
+
+form button:hover {
+  opacity: 0.85;
+}
+
+footer, footer * {
+  color: white !important;
+}
+
+footer {
+  background: rgba(0,0,0,0.20);
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  backdrop-filter: blur(4px);
+  margin-top: auto;
+}

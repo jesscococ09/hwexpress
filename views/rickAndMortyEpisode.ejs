@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("partials/head.ejs") %>
+    <title>Random Rick and Morty Episode</title>
+</head>
+<body>
+    <%- include("partials/nav.ejs") %>
+
+    <h1>Random Episode</h1>
+    <div class="episode-info">
+        <img src="/images/image.png" alt="Episode Image" width="250">
+        <h2><%= episode.name %></h2>
+        <p><strong>Air Date:</strong> <%= episode.air_date %></p>
+        <p><strong>Episode Code:</strong> <%= episode.episode %></p>
+    </div>
+
+    <%- include("partials/footer.ejs") %>
+</body>
+</html>
